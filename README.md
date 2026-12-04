@@ -38,16 +38,6 @@
 
 <img src="assets/divisor.svg" alt="" width="100%" />
 
-## Proyectos destacados
-
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **SGAR** <sub>(privado)</sub> | Sistema de asistencia, incidencias, horarios y reportes para un plantel de bachillerato. Exporta a CSV, PDF y Excel, con CI en GitHub Actions. | ![React](https://img.shields.io/badge/React-4b2a5e?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-a8456b?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-e8735f?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-f7a35c?style=flat-square) |
-| [**supagram**](https://github.com/ReeZquiuT/supagram) | Proyecto universitario (UTT). | ![TypeScript](https://img.shields.io/badge/TypeScript-a8456b?style=flat-square) |
-| [**SkillUp**](https://github.com/ReeZquiuT/SkillUp) | Proyecto personal. | ![HTML](https://img.shields.io/badge/HTML-e8735f?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-f7a35c?style=flat-square) |
-| [**landin-pages**](https://github.com/ReeZquiuT/landin-pages) | Colección de landing pages. | ![TypeScript](https://img.shields.io/badge/TypeScript-a8456b?style=flat-square) |
-
-<img src="assets/divisor.svg" alt="" width="100%" />
 
 ## Estadísticas
 
